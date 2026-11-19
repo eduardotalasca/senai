@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>links, listas e tabelas</title>
+</head>
+<body>
+    <a href="https://www.google.com/">acesse o google aqui</a>
+    <a href="https://www.google.com/" target="_blank">abra uma nova aba do google aqui</a>
+    <a href="index.html">link interno</a>
+    <a href="#sobre">link ancora</a>
+    <a href="mailto:contato@teste.com">link de email</a>
+    <a href="tel:+5549123456789">link de telefone</a>
+    <a href="teste.pdf" download>link de download</a>
+    <br><br>
+    <!--exemplo pratico-->
+    <nav>
+        <a href="#servicos" title="clique aqui e vá para serviços">Serviços</a>
+        <a href="#contato">Contato</a>
+    </nav>
+    <section id="servicos">
+        <h2>Serviços</h2>
+    </section>
+    <section id="contato">
+        <h2>Contato</h2>
+    </section>
+    <hr>
+    <hr2>listas</hr2>
+    <ul><!--Listas não numeradas-->
+        <li>HTML</li> <!--li cria itens para a lista-->
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ul>
+    <ol><!--listas numeradas / ordenadas-->
+        <li>HTML</li> <!--li cria itens para a lista-->
+        <li>CSS</li>
+        <li>JavaScript</li>
+    </ol>
+    <!-- <ol type=''></ol> definior o tipo de marcador A, a, i, I, 1-->
+     <!-- <ol start='2'></ol> definir o numero inicial da lista-->
+      <!--<ol reversed></ol> contagem decrescente-->
+      <!-- lista de descrição -->
+<dl>
+    <dt>HTML</dt>
+    <dd>Linguagem de marcação de hiértexte que estrutura o conteúdo</dd>
+
+    <dt>CSS</dt>
+    <dd>Linguagem de estilos que define a aparência</dd>
+</dl>
+<hr>
+
+<table>
+    <caption>Horários das aulas da semana</caption>
+    <thead><!-- CABEÇALHO DA TABELA-->
+        <tr><!--LINHA-->
+            <th scope='col'>dia</th>
+            <th scope='col'>Unidade Curricular</th>
+            <th scope='col'>Horários</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Segunda-Feira</td> <!--célula de dados-->
+            <td>projetos de front-end</td>
+            <td>14:00 - 17:30</td>
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="3">Intervalo: 15:15 às 15:30</td>
+        </tr>
+    </tfoot>
+</table>
+<hr>
+<img src="https://cdn.pixabay.com/photo/2024/04/24/18/41/ai-generated-8718312_1280.jpg" alt="" width="100px" height="auto">
+    <figure>
+        <img src="https://cdn.pixabay.com/photo/2024/04/24/18/41/ai-generated-8718312_1280.jpg" alt="" width="100px" height="auto">
+        <figcaption> imagem de um coração </figcaption>
+    </figure>
+    <a href="index.html">
+        <img src="https://cdn.pixabay.com/photo/2024/04/24/18/41/ai-generated-8718312_1280.jpg" alt="" width="100px height:auto">
+    </a>
+</body>
+</html>
