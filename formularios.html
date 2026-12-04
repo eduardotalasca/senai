@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários</title>
+</head>
+<body>
+    <label for="email">E-mail</label>
+    <input type="email" id="email"  name="email">
+    <label>
+        E-mail
+        <input type="email" name="email">
+    </label>
+
+    <form action="index.html" method="post">
+        <label for="nomeCompleto">Nome Completo</label>
+        <input type="text" id="nomeCompleto" name="nome">
+        <label for="email">E-mail</label>
+        <input type="email" id="email"  name="email">
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" name="senha">
+        <label for="dado">Dado</label>
+        <input type="number" id="dado" name="dado" min="1" max="6" step="1">
+        <label for="pesquisa">Pesquisa de satisfação</label>
+        <input type="range" id="pesquisa" name="pesquisa" min="0" max="10" step="2">
+        <label for="arquivo">Arquivo PDF</label>
+        <input type="file" id="arquivo" name="arquivo" accept=".pdf" multiple>
+
+        <button type="submit">Enviar dados</button>
+        <button type="reset">Limpa dados</button>
+
+        <label for="telefone">Telefone</label>
+        <input type="tel" id="telefone" name="telefone">
+        <label for="site">Site</label>
+        <input type="url" id="site" name="site">
+        <label for="data">Data</label>
+        <input type="date" id="data" name="data">
+        <label for="hora">Hora</label>
+        <input type="time" id="hora" name="hora">
+        <label for="dataehora">Data e Hora</label>
+        <input type="datetime" id="dataehora" name="dataehora">
+        <label for="semana">Semana</label>
+        <input type="week" id="semana" name="semana">
+        <label for="mes">Mês</label>
+        <input type="month" id="mes" name="mes">
+        <label for="cor">Cor</label>
+        <input type="color" id="cor" name="cor">
+        <label for="buscar">Buscar</label>
+        <input type="search" id="buscar" name="buscar">
+
+
+
+        <p>Quais tecnologias você já conhece?</p>
+        <label><input type="checkbox" name="tecnologia" value="html">HTML</label>
+        <label><input type="checkbox" name="tecnologia" value="css">CSS</label>
+        <label><input type="checkbox" name="tecnologia" value="js">JavaScript</label>
+
+        <p>Turno de Preferência:</p>
+        <label><input type="radio" name="turno" value="matutino">Matutino</label>
+        <label><input type="radio" name="turno" value="vespertino">Vespertino</label>
+        <label><input type="radio" name="turno" value="noturno">Noturno</label>
+
+
+        <label for="curso">Cursos</label>
+        <select name="curso" id="curso">
+            <option value="">Selecione...</option>
+            <option value="informatica">Informática para internet</option>
+            <option value="desenvolvimento">Desenvolvimento de Sistemas</option>
+            <optgroup label="Gestão">
+                <option value="adm">Administração</option>
+                <option value="contabeis">Ciências contabeis</option>
+            </optgroup>
+        </select>
+        <br>
+        <label for="cidade">Cidade</label>
+        <input list="cidades" id="cidade" name="cidade">
+        <datalist id="cidades">
+            <option value="Chapecó">
+            <option value="Florianópolis">
+            <option value="Xaxim">
+        </datalist>
+        <label for="mensagem">Mensagem</label>
+        <textarea name="mensagem" id="mensagem" cols="40" rows="5" minlength="3" maxlength="500"></textarea>
+        <label for="cep">CEP</label>
+        <input type="text" id="cep" name="cep"
+        pattern="[0-9]{5}-[0-9]{3}" placeholder="00000-000" title="Formato: 00000-000" required>
+        <hr>
+        <label for="nomeCompleto">Nome Completo</label>
+        <input type="text" id="nomeCompleto" name="nome" autofocus>
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" autocomplete="email">
+        <label for="leitura">Somente leitura</label>
+        <input type="text" id="leitura" name="leitura" readonly>
+        <label for="desabilitado">Desabilitado</label>
+        <input type="text" id="desabilitado" name="desabilitado" disabled>
+    </form>
+</body>
+</html>
